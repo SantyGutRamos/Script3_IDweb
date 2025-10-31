@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios DOM</title>
+    <style>
+        body { 
+            font-family: sans-serif; 
+            padding: 20px; 
+            transition: background-color 0.3s;
+        }
+        #contenedor-hijo { 
+            border: 1px solid #ccc; 
+            padding: 10px; 
+            margin-top: 15px; 
+        }
+        h1 { transition: all 0.3s; }
+        
+        .caja {
+            width: 100px;
+            height: 100px;
+            border: 2px solid #333;
+            background-color: #eee;
+            display: inline-block;
+            margin: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .caja.activa {
+            background-color: #ffc107;
+            border-color: #c90;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Texto Original</h1>
+    <hr>
+
+    <h3>Ejercicio 1: Párrafos</h3>
+    <p id="primer-parrafo">Este es el primer párrafo (ID).</p>
+    <p class="mi-clase">Este es el segundo párrafo (clase).</p>
+    <p class="mi-clase">Este es el tercer párrafo (clase).</p>
+    <hr>
+
+    <h3>Ejercicio 3: Lista dinámica</h3>
+    <div id="lista-container">
+    </div>
+    <hr>
+
+    <h3>Ejercicio 4: Contenedor</h3>
+    <div id="padre-principal">
+        <div id="contenedor-hijo">
+            <h2>Un título hijo</h2>
+            <p>Un párrafo hijo.</p>
+            <span>Otro hijo.</span>
+        </div>
+    </div>
+    <hr>
+
+    <h3>Ejercicio 5: Botón de color</h3>
+    <button id="btn-color">Cambiar Color de Fondo</button>
+    <hr>
+
+    <h3>Ejercicio 6: Lista de Tareas</h3>
+    <form id="form-tarea">
+        <input type="text" id="input-tarea" placeholder="Nueva tarea" required>
+        <button type="submit">Agregar tarea</button>
+    </form>
+    <ul id="lista-tareas"></ul>
+    <hr>
+
+    <h3>Ejercicio 7: Lista con Delegación</h3>
+    <form id="form-delegada">
+        <input type="text" id="input-delegado" placeholder="Nueva tarea (delegada)" required>
+        <button type="submit">Agregar tarea</button>
+    </form>
+    <ul id="lista-delegada"></ul>
+    <hr>
+
+    <h3>Ejercicio 8: Tabla Ordenable</h3>
+    <button id="btn-ordenar">Ordenar por Edad (Asc/Desc)</button>
+    <table border="1" style="margin-top: 10px; border-collapse: collapse;">
+        <thead>
+            <tr>
+                <th style="padding: 5px;">Nombre</th>
+                <th style="padding: 5px;">Edad</th>
+            </tr>
+        </thead>
+        <tbody id="tbody-datos">
+            <tr>
+                <td style="padding: 5px;">Ana</td>
+                <td style="padding: 5px;">25</td>
+            </tr>
+            <tr>
+                <td style="padding: 5px;">Luis</td>
+                <td style="padding: 5px;">30</td>
+            </tr>
+            <tr>
+                <td style="padding: 5px;">Carlos</td>
+                <td style="padding: 5px;">22</td>
+            </tr>
+            <tr>
+                <td style="padding: 5px;">Maria</td>
+                <td style="padding: 5px;">28</td>
+            </tr>
+        </tbody>
+    </table>
+    <hr>
+
+    <h3>Ejercicio 9: Cajas Activas</h3>
+    <div class="caja"></div>
+    <div class="caja"></div>
+    <div class="caja"></div>
+    <hr>
+    
+    <h3>Ejercicio 10: Fetch API</h3>
+    <p>Los resultados se mostrarán en la consola (F12).</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
